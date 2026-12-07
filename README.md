@@ -11,7 +11,7 @@
 
 ## Part of FreeSynergy
 
-FreeSynergy is a family of programs that are free for everyone, forever, and that keep your data yours. The documentation, the manifesto and the overall plan live in [fs-documentation](https://github.com/FreeSynergy/fs-documentation); the reading version is at <https://freesynergy.github.io/fs-documentation/>.
+FreeSynergy is a family of programs that are free for everyone, forever, and that keep your data yours. The documentation, the manifesto and the overall plan live in [fs-documentation](https://github.com/FreeSynergy-Net/fs-documentation); the reading version is at <https://freesynergy.github.io/fs-documentation/>.
 
 ## For developers
 
@@ -35,7 +35,7 @@ FreeSynergy is a family of programs that are free for everyone, forever, and tha
 
 ## Teil von FreeSynergy
 
-FreeSynergy ist eine Familie von Programmen, die für alle frei und für immer frei sind und deine Daten bei dir lassen. Dokumentation, Manifest und Gesamtplan liegen in [fs-documentation](https://github.com/FreeSynergy/fs-documentation); die Leseversion ist <https://freesynergy.github.io/fs-documentation/>.
+FreeSynergy ist eine Familie von Programmen, die für alle frei und für immer frei sind und deine Daten bei dir lassen. Dokumentation, Manifest und Gesamtplan liegen in [fs-documentation](https://github.com/FreeSynergy-Net/fs-documentation); die Leseversion ist <https://freesynergy.github.io/fs-documentation/>.
 
 ## Für Entwickelnde
 
